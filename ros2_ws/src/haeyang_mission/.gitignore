@@ -1,0 +1,6 @@
+# 실행하면 생기는 것
+slprj/
+*.slxc
+*.autosave
+__pycache__/
+generated/

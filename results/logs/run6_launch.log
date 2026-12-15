@@ -1,0 +1,703 @@
+ROS_DOMAIN_ID=57   GZ_PARTITION=hy1
+Simulink 모델을 먼저 열어 두었는가? (WSL 포트 예약 문제 — 안 열었으면 Ctrl+C 후 MATLAB 부터)
+[INFO] [launch]: All log files can be found below /home/sjhan/.ros/log/2026-12-16-00-18-04-327500-DESKTOP-93RKFJ5-595
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: [mission] 월드 /home/sjhan/capstone_ws/src/haeyang_mission/course/TP_haeyang/haeyangnuri.sdf  배 /home/sjhan/capstone_ws/src/haeyang_mission/generated/wamv_term_lite.urdf  자리 (0.0, -32.0, 1.5708)  모드 gui
+['xacro', '/home/sjhan/capstone_ws/src/haeyang_mission/generated/wamv_term_lite.urdf', 'namespace:=wamv', 'locked:=true', 'vrx_sensors_enabled:=true', 'thruster_config:=H']
+[INFO] [ruby $(which gz) sim-1]: process started with pid [599]
+[INFO] [monitor_sim-2]: process started with pid [601]
+[INFO] [create-3]: process started with pid [604]
+[INFO] [parameter_bridge-4]: process started with pid [606]
+[INFO] [wait_sensors-5]: process started with pid [609]
+[create-3] [INFO] [1797347884.961568145] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-4] [INFO] [1797347885.068119124] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (ignition.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797347885.074167028] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/vrx/task/info (ignition.msgs.Param) -> /vrx/task/info (ros_gz_interfaces/msg/ParamVec)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797347885.081788624] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/vrx/debug/wind/speed (ignition.msgs.Float) -> /vrx/debug/wind/speed (std_msgs/msg/Float32)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797347885.084486897] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/vrx/debug/wind/direction (ignition.msgs.Float) -> /vrx/debug/wind/direction (std_msgs/msg/Float32)] (Lazy 0)
+[ruby $(which gz) sim-1] [1;36m[Dbg] [gz.cc:165] [0m[1;36mSubscribing to [[0m[1;36m/gazebo/starting_world[0m[1;36m].[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [gz.cc:167] [0m[1;36mWaiting for a world to be set from the GUI...[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mReceived world [[0m[1;32m/home/sjhan/capstone_ws/src/haeyang_mission/course/TP_haeyang/haeyangnuri.sdf[0m[1;32m] from the GUI.[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [gz.cc:171] [0m[1;36mUnsubscribing from [[0m[1;36m/gazebo/starting_world[0m[1;36m].[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m7.9.0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/home/sjhan/capstone_ws/src/haeyang_mission/course/TP_haeyang/haeyangnuri.sdf[0m[1;32m].[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Physics.cc:889] [0m[1;36mLoaded [[0m[1;36mgz::physics::dartsim::Plugin[0m[1;36m] from library [[0m[1;36m/usr/lib/x86_64-linux-gnu/gz-physics-6/engine-plugins/libgz-physics-dartsim-plugin.so[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Physics[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mCreate service on [[0m[1;32m/world/haeyangnuri/create[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mRemove service on [[0m[1;32m/world/haeyangnuri/remove[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPose service on [[0m[1;32m/world/haeyangnuri/set_pose[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPose service on [[0m[1;32m/world/haeyangnuri/set_pose_vector[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mLight configuration service on [[0m[1;32m/world/haeyangnuri/light_config[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPhysics service on [[0m[1;32m/world/haeyangnuri/set_physics[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates service on [[0m[1;32m/world/haeyangnuri/set_spherical_coordinates[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mEnable collision service on [[0m[1;32m/world/haeyangnuri/enable_collision[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mDisable collision service on [[0m[1;32m/world/haeyangnuri/disable_collision[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mMaterial service on [[0m[1;32m/world/haeyangnuri/visual_config[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mMaterial service on [[0m[1;32m/world/haeyangnuri/wheel_slip[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::UserCommands[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Sensors.cc:525] [0m[1;36mConfiguring Sensors system[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Sensors.cc:444] [0m[1;36mSensorsPrivate::Run[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Sensors[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Sensors.cc:421] [0m[1;36mSensorsPrivate::RenderThread started[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Sensors.cc:261] [0m[1;36mWaiting for init[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Imu[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Magnetometer[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::ForceTorque[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing particle emitter information on [[0m[1;32m/world/haeyangnuri/particle_emitters[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::ParticleEmitter2[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::SceneBroadcaster[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Contact[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::NavSat[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mvrx::WaveVisual[0m[1;36m] for entity [[0m[1;36m6[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/haeyangnuri[0m[1;32m/control], [[0m[1;32m/world/haeyangnuri[0m[1;32m/control/state] and [[0m[1;32m/world/haeyangnuri[0m[1;32m/playback/control][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mhaeyangnuri[0m[1;32m] initialized with [[0m[1;32m4ms[0m[1;32m] physics profile.[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[create-3] [INFO] [1797347887.553277858] [ros_gz_sim]: Requested creation of entity.
+[create-3] [INFO] [1797347887.553371259] [ros_gz_sim]: OK creation of entity.
+[ruby $(which gz) sim-1] [1;33m[Wrn] [Model.hh:69] [0m[1;33mSkipping serialization / deserialization for models [0m[1;33mwith //pose/@relative_to attribute.[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[Wrn] [Component.hh:144] [0m[1;33mTrying to serialize component with data type [[0m[1;33mN3sdf3v135WorldE[0m[1;33m], which doesn't have [0m[1;33m`operator<<`. Component will not be serialized.[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mFound no pub[1;32m[Msg] [0m[1;32mGazebo Sim GUI    v[0m[1;32m7.9.0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Gui.cc:261] [0m[1;36mWaiting for subscribers to [[0m[1;36m/gazebo/starting_world[0m[1;36m]...[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Application.cc:89] [0m[1;36mInitializing application.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Application.cc:121] [0m[1;36mQt using OpenGL graphics interface[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:600] [0m[1;36mCreate main window[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [PathManager.cc:67] [0m[1;36mRequesting resource paths through [[0m[1;36m/gazebo/resource_paths/get[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Gui.cc:341] [0m[1;36mGUI requesting list of world names. The server may be busy [0m[1;36mdownloading resources. Please be patient.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [GuiRunner.cc:149] [0m[1;36mRequesting initial state from [[0m[1;36m/world/haeyangnuri/state[0m[1;36m]...[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [PathManager.cc:56] [0m[1;36mReceived resource paths.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading config [[0m[1;32m/home/sjhan/capstone_ws/src/haeyang_mission/config/gui_rec_small.config[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:452] [0m[1;36mLoading plugin [[0m[1;36mMinimalScene[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [MinimalScene.cc:655] [0m[1;36mCreating gz-rendering interface for OpenGL[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [MinimalScene.cc:655] [0m[1;36mCreating gz-rendering interface for OpenGL[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [MinimalScene.cc:815] [0m[1;36mCreating render thread interface for OpenGL[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32m3D View[0m[1;32m] to main window[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMinimalScene[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/gz-gui-7/plugins/libMinimalScene.so[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:452] [0m[1;36mLoading plugin [[0m[1;36mGzSceneManager[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScene Manager[0m[1;32m] to main window[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mGzSceneManager[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/gz-sim-7/plugins/gui/libGzSceneManager.so[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:452] [0m[1;36mLoading plugin [[0m[1;36mInteractiveViewControl[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view controller topic advertised on [[0m[1;32m/gui/camera/view_control[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera reference visual topic advertised on [[0m[1;32m/gui/camera/view_control/reference_visual[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view control sensitivity advertised on [[0m[1;32m/gui/camera/view_control/sensitivity[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mInteractive view control[0m[1;32m] to main window[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mInteractiveViewControl[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/gz-gui-7/plugins/libInteractiveViewControl.so[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:452] [0m[1;36mLoading plugin [[0m[1;36mCameraTracking[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCamera tracking[0m[1;32m] to main window[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCameraTracking[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/gz-gui-7/plugins/libCameraTracking.so[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:322] [0m[1;36mLoading window config[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing server control service [[0m[1;32m/server_control[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Component.hh:189] [0m[1;33mTrying to deserialize component with data type [[0m[1;33mN3sdf3v135WorldE[0m[1;33m], which doesn't have [0m[1;33m`operator>>`. Component will not be deserialized.[0m[1;33m[0m
+[INFO] [create-3]: process has finished cleanly [pid 604]
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33mWarning [Utils.cc:132][0m [/sdf/plugin[@name="vrx::WaveVisual"]:<data-string>:L1]: XML Element[plugin], child of element[sdf], not defined in SDF. Copying[plugin] as children of [sdf].
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [Application.cc:614] [0m[1;36mApplyinlishers on /clock, adding root clock topic[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:480] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m8[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m2[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m3[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m4[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m5[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m6[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationFeatures.cc:72] [0m[1;36mSimulation timestep set to: [0m[1;36m0.004[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/haeyangnuri/scene/info[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/haeyangnuri/scene/deletion[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/haeyangnuri/state[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/haeyangnuri[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [EntityComponentManager.cc:1655] [0m[1;36mUpdated state thread iterators: [0m[1;36m4[0m[1;36m threads processing around [0m[1;36m143[0m[1;36m entities each.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mThruster listening to commands on [[0m[1;32mwamv/thrusters/left/thrust[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mThruster listening to enable_deadband on [[0m[1;32mwamv/thrusters/left/thrust/enable_deadband[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Thruster.cc:496] [0m[1;36mUsing velocity control for propeller joint.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Thruster[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mJointPositionController subscribing to Double messages on [[0m[1;32mwamv/thrusters/left/pos[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:302] [0m[1;36m[JointPositionController] system parameters:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:303] [0m[1;36mp_gain: [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:304] [0m[1;36mi_gain: [[0m[1;36m0.1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:305] [0m[1;36md_gain: [[0m[1;36m0.01[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:306] [0m[1;36mi_max: [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:307] [0m[1;36mi_min: [[0m[1;36m-1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:308] [0m[1;36mcmd_max: [[0m[1;36m1000[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:309] [0m[1;36mcmd_min: [[0m[1;36m-1000[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:310] [0m[1;36mcmd_offset: [[0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:311] [0m[1;36mTopic: [[0m[1;36mwamv/thrusters/left/pos[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:312] [0m[1;36minitial_position: [[0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::JointPositionController[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mThruster listening to commands on [[0m[1;32mwamv/thrusters/right/thrust[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mThruster listening to enable_deadband on [[0m[1;32mwamv/thrusters/right/thrust/enable_deadband[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Thruster.cc:496] [0m[1;36mUsing velocity control for propeller joint.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Thruster[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mJointPositionController subscribing to Double messages on [[0m[1;32mwamv/thrusters/right/pos[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:302] [0m[1;36m[JointPositionController] system parameters:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:303] [0m[1;36mp_gain: [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:304] [0m[1;36mi_gain: [[0m[1;36m0.1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:305] [0m[1;36md_gain: [[0m[1;36m0.01[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:306] [0m[1;36mi_max: [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:307] [0m[1;36mi_min: [[0m[1;36m-1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:308] [0m[1;36mcmd_max: [[0m[1;36m1000[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:309] [0m[1;36mcmd_min: [[0m[1;36m-1000[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:310] [0m[1;36mcmd_offset: [[0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:311] [0m[1;36mTopic: [[0m[1;36mwamv/thrusters/right/pos[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:312] [0m[1;36minitial_position: [[0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::JointPositionController[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mThruster listening to commands on [[0m[1;32mwamv/thrusters/bow/thrust[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mThruster listening to enable_deadband on [[0m[1;32mwamv/thrusters/bow/thrust/enable_deadband[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Thruster.cc:496] [0m[1;36mUsing velocity control for propeller joint.[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Thruster[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mJointPositionController subscribing to Double messages on [[0m[1;32mwamv/thrusters/bow/pos[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:302] [0m[1;36m[JointPositionController] system parameters:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:303] [0m[1;36mp_gain: [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:304] [0m[1;36mi_gain: [[0m[1;36m0.1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:305] [0m[1;36md_gain: [[0m[1;36m0.01[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:306] [0m[1;36mi_max: [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:307] [0m[1;36mi_min: [[0m[1;36m-1[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:308] [0m[1;36mcmd_max: [[0m[1;36m1000[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:309] [0m[1;36mcmd_min: [[0m[1;36m-1000[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:310] [0m[1;36mcmd_offset: [[0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:311] [0m[1;36mTopic: [[0m[1;36mwamv/thrusters/bow/pos[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [JointPositionController.cc:312] [0m[1;36minitial_position: [[0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::JointPositionController[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:188] [0m[1;36mSurface plugin successfully configured with the following [0m[1;36mparameters:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:190] [0m[1;36m  <link_name>: [0m[1;36mwamv/base_link[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:191] [0m[1;36m  <vehicle_length>: [0m[1;36m4.9[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:192] [0m[1;36m  <hull_radius>: [0m[1;36m0.213[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:193] [0m[1;36m  <fluid_level>: [0m[1;36m0[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:194] [0m[1;36m  <fluid_density>: [0m[1;36m997.774[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:195] [0m[1;36m  <points>:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:197] [0m[1;36m    [[0m[1;36m0.6[0m[1;36m [0m[1;36m1.03[0m[1;36m [0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:197] [0m[1;36m    [[0m[1;36m-1.4[0m[1;36m [0m[1;36m1.03[0m[1;36m [0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mvrx::Surface[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:188] [0m[1;36mSurface plugin successfully configured with the following [0m[1;36mparameters:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:190] [0m[1;36m  <link_name>: [0m[1;36mwamv/base_link[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:191] [0m[1;36m  <vehicle_length>: [0m[1;36m4.9[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:192] [0m[1;36m  <hull_radius>: [0m[1;36m0.213[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:193] [0m[1;36m  <fluid_level>: [0m[1;36m0[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:194] [0m[1;36m  <fluid_density>: [0m[1;36m997.774[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:195] [0m[1;36m  <points>:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:197] [0m[1;36m    [[0m[1;36m0.6[0m[1;36m [0m[1;36m-1.03[0m[1;36m [0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Surface.cc:197] [0m[1;36m    [[0m[1;36m-1.4[0m[1;36m [0m[1;36m-1.03[0m[1;36m [0m[1;36m0[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mvrx::Surface[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:164] [0m[1;36mSimpleHydrodynamics plugin successfully configured with the [0m[1;36mfollowing parameters:[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:166] [0m[1;36m  <link_name>: [0m[1;36mwamv/base_link[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:167] [0m[1;36m  <xDotU>: [0m[1;36m0[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:168] [0m[1;36m  <yDotV>: [0m[1;36m0[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:169] [0m[1;36m  <zDotW>: [0m[1;36m0.1[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:170] [0m[1;36m  <kDotP>: [0m[1;36m0.1[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:171] [0m[1;36m  <mDotQ>: [0m[1;36m0.1[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:172] [0m[1;36m  <nDotR>: [0m[1;36m0[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:173] [0m[1;36m  <xU>: [0m[1;36m100[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:174] [0m[1;36m  <xUU>: [0m[1;36m150[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:175] [0m[1;36m  <yV>: [0m[1;36m100[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:176] [0m[1;36m  <yVV>: [0m[1;36m100[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:177] [0m[1;36m  <zW>: [0m[1;36m500[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:178] [0m[1;36m  <zWW>: [0m[1;36m0[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:179] [0m[1;36m  <kP>: [0m[1;36m3g config[0m[1;36m[0m
+[INFO] [optical_frame_publisher-6]: process started with pid [785]
+[INFO] [parameter_bridge-7]: process started with pid [787]
+[INFO] [pose_tf_broadcaster-8]: process started with pid [789]
+[INFO] [robot_state_publisher-9]: process started with pid [791]
+[ruby $(which gz) sim-1] [1;33m[Wrn] [Component.hh:127] [0m[1;33mTrying to serialize component with data type [[0m[1;33mSt10shared_ptrIN3sdf3v137ElementEE[0m[1;33m], which doesn't have [0m[1;33m`operator<<`. Component will not be serialized.[0m[1;33m[0m
+[ruby $(which gz) sim-1] 00[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:180] [0m[1;36m  <kPP>: [0m[1;36m600[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:181] [0m[1;36m  <mQ>: [0m[1;36m900[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:182] [0m[1;36m  <mQQ>: [0m[1;36m900[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:183] [0m[1;36m  <nR>: [0m[1;36m800[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimpleHydrodynamics.cc:184] [0m[1;36m  <nRR>: [0m[1;36m800[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mvrx::SimpleHydrodynamics[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [DetachableJoint.cc:137] [0m[1;36mDetach topic is: [0m[1;36m/vrx/release[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [DetachableJoint.cc:143] [0m[1;36mDetachableJoint subscribing to messages on [0m[1;36m[[0m[1;36m/vrx/release[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [DetachableJoint.cc:160] [0m[1;36mAttach topic is: [0m[1;36m/model/wamv/detachable_joint/attach[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [DetachableJoint.cc:195] [0m[1;36mOutput topic is: [0m[1;36m/model/platform/detachable_joint/state[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::DetachableJoint[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::PosePublisher[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::JointStatePublisher[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry on [[0m[1;32m/model/wamv/odometry[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mOdometryPublisher publishing odometry with covariance on [[0m[1;32m/model/wamv/odometry_with_covariance[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mOdometryPublisher publishing Pose_V (TF) on [[0m[1;32m/model/wamv/pose[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SystemManager.cc:74] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::OdometryPublisher[0m[1;36m] for entity [[0m[1;36m571[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [UserCommands.cc:1263] [0m[1;36mCreated entity [[0m[1;36m571[0m[1;36m] named [[0m[1;36mwamv[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mContact system publishing on [0m[1;32m/vrx/contacts[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Sensors.cc:680] [0m[1;36mInitialization needed[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [Sensors.cc:273] [0m[1;36mInitializing render context[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre[0m[1;32m][0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [ImuSensor.cc:149] [0m[1;36mIMU data for [[0m[1;36mwamv::wamv/imu_wamv_link::imu_wamv_sensor[0m[1;36m] advertised on [[0m[1;36mworld/haeyangnuri/model/wamv/link/wamv/imu_wamv_link/sensor/imu_wamv_sensor/imu[0m[1;36m][0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m2[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m4[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m6[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m3[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m5[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:507] [0m[1;36mExiting postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:480] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m14[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;31m[Err] [BaseScene.cc:1409] [0m[1;31mSky not supported by: [0m[1;31mogre[0m[1;31m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[parameter_bridge-7] [INFO] [1797347888.070771731] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/wamv/pose (ignition.msgs.Pose_V) -> /model/wamv/pose (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.073225069] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/wamv/pose_static (ignition.msgs.Pose_V) -> /model/wamv/pose_static (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.074457962] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/joint_state (ignition.msgs.Model) -> /world/haeyangnuri/model/wamv/joint_state (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.075727198] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/vrx/contacts (ignition.msgs.Contacts) -> /vrx/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.077732065] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/front_camera_sensor/image (ignition.msgs.Image) -> /world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/front_camera_sensor/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.078290640] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/front_camera_sensor/camera_info (ignition.msgs.CameraInfo) -> /world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/front_camera_sensor/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.079429206] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/lidar_wamv_sensor/scan (ignition.msgs.LaserScan) -> /world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/lidar_wamv_sensor/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.080315535] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/lidar_wamv_sensor/scan/points (ignition.msgs.PointCloudPacked) -> /world/haeyangnuri/model/wamv/link/wamv/base_link/sensor/lidar_wamv_sensor/scan/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.080914667] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/link/wamv/gps_wamv_link/sensor/navsat/navsat (ignition.msgs.NavSat) -> /world/haeyangnuri/model/wamv/link/wamv/gps_wamv_link/sensor/navsat/navsat (sensor_msgs/msg/NavSatFix)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.081596133] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/haeyangnuri/model/wamv/link/wamv/imu_wamv_link/sensor/imu_wamv_sensor/imu (ignition.msgs.IMU) -> /world/haeyangnuri/model/wamv/link/wamv/imu_wamv_link/sensor/imu_wamv_sensor/imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.082557297] [wamv.ros_gz_bridge]: Creating ROS->GZ Bridge: [wamv/thrusters/left/thrust (std_msgs/msg/Float64) -> wamv/thrusters/left/thrust (ignition.msgs.Double)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.083321609] [wamv.ros_gz_bridge]: Creating ROS->GZ Bridge: [wamv/thrusters/left/pos (std_msgs/msg/Float64) -> wamv/thrusters/left/pos (ignition.msgs.Double)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.083903843] [wamv.ros_gz_bridge]: Creating ROS->GZ Bridge: [wamv/thrusters/right/thrust (std_msgs/msg/Float64) -> wamv/thrusters/right/thrust (ignition.msgs.Double)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.084510404] [wamv.ros_gz_bridge]: Creating ROS->GZ Bridge: [wamv/thrusters/right/pos (std_msgs/msg/Float64) -> wamv/thrusters/right/pos (ignition.msgs.Double)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.086352903] [wamv.ros_gz_bridge]: Creating ROS->GZ Bridge: [wamv/thrusters/bow/thrust (std_msgs/msg/Float64) -> wamv/thrusters/bow/thrust (ignition.msgs.Double)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.086951383] [wamv.ros_gz_bridge]: Creating ROS->GZ Bridge: [wamv/thrusters/bow/pos (std_msgs/msg/Float64) -> wamv/thrusters/bow/pos (ignition.msgs.Double)] (Lazy 0)
+[parameter_bridge-7] [INFO] [1797347888.087646377] [wamv.ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/wamv/odometry (ignition.msgs.Odometry) -> /model/wamv/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[robot_state_publisher-9] [WARN] [1797347888.095726587] [kdl_parser]: The root link wamv/base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-9] [INFO] [1797347888.095848009] [wamv.robot_state_publisher]: got segment wamv/base_link
+[robot_state_publisher-9] [INFO] [1797347888.095917807] [wamv.robot_state_publisher]: got segment wamv/bow_engine_link
+[robot_state_publisher-9] [INFO] [1797347888.095922592] [wamv.robot_state_publisher]: got segment wamv/bow_propeller_link
+[robot_state_publisher-9] [INFO] [1797347888.095925423] [wamv.robot_state_publisher]: got segment wamv/cpu_cases_link
+[robot_state_publisher-9] [INFO] [1797347888.095928072] [wamv.robot_state_publisher]: got segment wamv/front_camera_link
+[robot_state_publisher-9] [INFO] [1797347888.095930537] [wamv.robot_state_publisher]: got segment wamv/front_camera_link_optical
+[robot_state_publisher-9] [INFO] [1797347888.095932875] [wamv.robot_state_publisher]: got segment wamv/front_camera_post_arm_link
+[robot_state_publisher-9] [INFO] [1797347888.095935148] [wamv.robot_state_publisher]: got segment wamv/front_camera_post_link
+[robot_state_publisher-9] [INFO] [1797347888.095937569] [wamv.robot_state_publisher]: got segment wamv/gps_wamv_link
+[robot_state_publisher-9] [INFO] [1797347888.095939930] [wamv.robot_state_publisher]: got segment wamv/imu_wamv_link
+[robot_state_publisher-9] [INFO] [1797347888.095942166] [wamv.robot_state_publisher]: got segment wamv/left_battery_link
+[robot_state_publisher-9] [INFO] [1797347888.095944426] [wamv.robot_state_publisher]: got segment wamv/left_engine_link
+[robot_state_publisher-9] [INFO] [1797347888.095946569] [wamv.robot_state_publisher]: got segment wamv/left_propeller_link
+[robot_state_publisher-9] [INFO] [1797347888.095948714] [wamv.robot_state_publisher]: got segment wamv/lidar_wamv_link
+[robot_state_publisher-9] [INFO] [1797347888.095950911] [wamv.robot_state_publisher]: got segment wamv/lidar_wamv_post_arm_link
+[robot_state_publisher-9] [INFO] [1797347888.095953108] [wamv.robot_state_publisher]: got segment wamv/lidar_wamv_post_link
+[robot_state_publisher-9] [INFO] [1797347888.095955258] [wamv.robot_state_publisher]: got segment wamv/right_battery_link
+[robot_state_publisher-9] [INFO] [1797347888.095957348] [wamv.robot_state_publisher]: got segment wamv/right_engine_link
+[robot_state_publisher-9] [INFO] [1797347888.095959617] [wamv.robot_state_publisher]: got segment wamv/right_propeller_link
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[INFO] [wait_sensors-5]: process has finished cleanly [pid 609]
+[INFO] [launch.user]: [mission] 센서 토픽 확인 — 회피 · 인지 노드를 띄운다
+[INFO] [launch.user]: [mission] 도킹 지정 표식: red triangle   keep-out 2.0 m   배를 풀었음
+[INFO] [cloud_to_scan-10]: process started with pid [875]
+[INFO] [ca_bridge-11]: process started with pid [877]
+[INFO] [vfh_avoider-12]: process started with pid [879]
+[INFO] [gate_cam-13]: process started with pid [881]
+[INFO] [dock_cam-14]: process started with pid [883]
+[INFO] [release-15]: process started with pid [885]
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[cloud_to_scan-10] [INFO] [1797347889.585502602] [cloud_to_scan]: /wamv/sensors/lidars/lidar_wamv_sensor/points -> /wamv/sensors/lidars/lidar_wamv_sensor/scan_obs   z -1.45..1.0 m, 440 bins
+[ca_bridge-11] [INFO] [1797347889.596471571] [ca_bridge]: /wamv/sensors/position/ground_truth_odometry  ->  /wamv/gps_pose  (ENU 그대로)
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[INFO] [release-15]: process has finished cleanly [pid 885]
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[vfh_avoider-12] [INFO] [1797347889.740526429] [collision_avoidance_enu]: CollisionAvoidanceENU Node Ready!!
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;36m[Dbg] [SimulationRunner.cc:491] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [GuiRunner.cc:372] [0m[1;36mLoaded system [[0m[1;36mvrx::WaveVisual[0m[1;36m] for entity [[0m[1;36m6[0m[1;36m] in GUI[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [GuiRunner.cc:372] [0m[1;36mLoaded system [[0m[1;36mvrx::WaveVisual[0m[1;36m] for entity [[0m[1;36m6[0m[1;36m] in GUI[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [GuiRunner.cc:372] [0m[1;36mLoaded system [[0m[1;36mvrx::WaveVisual[0m[1;36m] for entity [[0m[1;36m6[0m[1;36m] in GUI[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mInput Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mmodel:     [0m[1;32mPMS[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mnumber:     [0m[1;32m3[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mscale:      [0m[1;32m1.1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mangle:      [0m[1;32m0.4[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[dock_cam-14] [INFO] [1797347890.383731559] [dock_cam]: dock_cam ready  target = red triangle,  bays [-8.6, 0.0, 8.6]
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[gate_cam-13] [INFO] [1797347890.420090715] [gate_cam]: gate_cam ready  (red on starboard)
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[cloud_to_scan-10] [INFO] [1797347890.590964121] [cloud_to_scan]: scan #1: 73 bins hit, nearest 6.20 m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepness:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitude:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiod:     [0m[1;32m5[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirection:  [0m[1;32m0[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mtau:  [0m[1;32m2[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mgain:  [0m[1;32m1[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mDerived Parameters:[0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mamplitudes:  [0m[1;32m0.121167[0m[1;32m, [0m[1;32m0.130759[0m[1;32m, [0m[1;32m0.128568[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mwavenumbers: [0m[1;32m0.133171[0m[1;32m, [0m[1;32m0.161136[0m[1;32m, [0m[1;32m0.194975[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32momegas:      [0m[1;32m1.1424[0m[1;32m, [0m[1;32m1.25664[0m[1;32m, [0m[1;32m1.3823[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mperiods:     [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5.5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m5[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m4.54545[0m[1;32m, [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mphases:      [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32msteepnesses: [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m0[0m[1;32m, [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mdirections:  [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m-0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m1[0m[1;32m [0m[1;32m0[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m0.921061[0m[1;32m [0m[1;32m0.389418[0m[1;32m; [0m[1;32m[GUI] [0m[1;32m[Msg] [0m[1;32m[0m
+[ruby $(which gz) sim-1] [1;36m[GUI] [Dbg] [GuiRunner.cc:372] [0m[1;36mLoaded system [[0m[1;36mvrx::WaveVisual[0m[1;36m] for entity [[0m[1;36m6[0m[1;36m] in GUI[0m[1;36m[0m
+[ruby $(which gz) sim-1] [1;33mWarning [Utils.cc:132][0m [/sdf/plugin[@name="vrx::WaveVisual"]:<data-string>:L1]: XML Element[plugin], child of element[sdf], not defined in SDF. Copying[plugin] as children of [sdf].
+[dock_cam-14] [INFO] [1797347890.885601704] [dock_cam]: frame 1  syms 3  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): red-triangle:0  bay2(E+8.6): red-triangle:0
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Model.hh:98] [0m[1;33mUnable to deserialize sdf::Model[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;33m[GUI] [Wrn] [Component.hh:172] [0m[1;33mTrying to deserialize component with data type [[0m[1;33mSt10shared_ptrIN3sdf3v137ElementEE[0m[1;33m], which doesn't have [0m[1;33m`operator>>`. Component will not be deserialized.[0m[1;33m[0m
+[ruby $(which gz) sim-1] [1;31m[GUI] [Err] [BaseScene.cc:1409] [0m[1;31mSky not supported by: [0m[1;31mogre[0m[1;31m[0m
+[gate_cam-13] [INFO] [1797347892.010489995] [gate_cam]: frame 1: red 5 green 2  pair yes  psi_gate 0.1 deg  d 6.4 m  pos E 0.0 N -25.7
+[dock_cam-14] [INFO] [1797347900.990667778] [dock_cam]: frame 31  syms 3  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): blue-triangle:2,red-triangle:0  bay2(E+8.6): red-triangle:0
+[cloud_to_scan-10] [INFO] [1797347901.789456484] [cloud_to_scan]: scan #101: 197 bins hit, nearest 6.19 m
+[gate_cam-13] [INFO] [1797347906.738887714] [gate_cam]: frame 51: red 5 green 2  pair yes  psi_gate 1.0 deg  d 6.4 m  pos E 0.1 N -25.7
+[dock_cam-14] [INFO] [1797347907.605339841] [dock_cam]: frame 61  syms 3  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): blue-triangle:4,red-triangle:0  bay2(E+8.6): red-triangle:0
+[cloud_to_scan-10] [INFO] [1797347913.185425557] [cloud_to_scan]: scan #201: 149 bins hit, nearest 6.17 m
+[vfh_avoider-12] [WARN] [1797347916.422830288] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[dock_cam-14] [INFO] [1797347917.634107768] [dock_cam]: frame 91  syms 3  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): red-triangle:0
+[gate_cam-13] [INFO] [1797347921.700356381] [gate_cam]: frame 101: red 5 green 2  pair yes  psi_gate 3.6 deg  d 6.4 m  pos E 0.3 N -25.7
+[cloud_to_scan-10] [INFO] [1797347925.029157438] [cloud_to_scan]: scan #301: 181 bins hit, nearest 6.11 m
+[dock_cam-14] [INFO] [1797347927.999524623] [dock_cam]: frame 121  syms 4  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): blue-triangle:2,red-triangle:0
+[parameter_bridge-7] [INFO] [1797347935.446670483] [wamv.ros_gz_bridge]: Passing message from ROS std_msgs/msg/Float64 to Gazebo gz.msgs.Double (showing msg only once per type)
+[dock_cam-14] [INFO] [1797347935.613008845] [dock_cam]: frame 151  syms 3  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): blue-triangle:2,red-triangle:0
+[gate_cam-13] [INFO] [1797347936.519984706] [gate_cam]: frame 151: red 4 green 2  pair yes  psi_gate 8.6 deg  d 7.0 m  pos E 0.5 N -25.3
+[cloud_to_scan-10] [INFO] [1797347936.682904847] [cloud_to_scan]: scan #401: 193 bins hit, nearest 5.94 m
+[dock_cam-14] [INFO] [1797347942.030849877] [dock_cam]: frame 181  syms 3  target red-triangle -> undecided   | bay0(E-8.6): red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): blue-triangle:4,red-triangle:0
+[gate_cam-13] [INFO] [1797347947.658901383] [gate_cam]: frame 201: red 3 green 1  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797347948.155205989] [cloud_to_scan]: scan #501: 145 bins hit, nearest 3.31 m
+[dock_cam-14] [INFO] [1797347951.289261994] [dock_cam]: frame 211  syms 3  target red-triangle -> undecided   | bay0(E-8.6): blue-triangle:1,red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): blue-triangle:8,red-triangle:0
+[dock_cam-14] [INFO] [1797347959.110919072] [dock_cam]: frame 241  syms 3  target red-triangle -> undecided   | bay0(E-8.6): blue-triangle:1,red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): blue-triangle:8,red-triangle:1
+[cloud_to_scan-10] [INFO] [1797347959.570226373] [cloud_to_scan]: scan #601: 260 bins hit, nearest 2.60 m
+[gate_cam-13] [INFO] [1797347960.334654427] [gate_cam]: frame 251: red 0 green 2  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[vfh_avoider-12] [WARN] [1797347964.503197390] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[dock_cam-14] [INFO] [1797347966.783263559] [dock_cam]: frame 271  syms 3  target red-triangle -> bay E+8.6 (26 votes)   | bay0(E-8.6): blue-triangle:1,red-triangle:0  bay1(E+0.0): blue-triangle:6,red-triangle:0  bay2(E+8.6): red-triangle:26,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797347970.885098715] [cloud_to_scan]: scan #701: 168 bins hit, nearest 3.23 m
+[dock_cam-14] [INFO] [1797347976.622393510] [dock_cam]: frame 301  syms 1  target red-triangle -> bay E+8.6 (47 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:12,blue-triangle:6  bay2(E+8.6): red-triangle:47,blue-triangle:8
+[gate_cam-13] [INFO] [1797347976.626907038] [gate_cam]: frame 301: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797347982.144672539] [cloud_to_scan]: scan #801: 293 bins hit, nearest 3.58 m
+[dock_cam-14] [INFO] [1797347986.284190238] [dock_cam]: frame 331  syms 1  target red-triangle -> bay E+8.6 (77 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:12,blue-triangle:6  bay2(E+8.6): red-triangle:77,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797347993.310482199] [cloud_to_scan]: scan #901: 262 bins hit, nearest 3.29 m
+[gate_cam-13] [INFO] [1797347993.980725143] [gate_cam]: frame 351: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797347997.459333213] [dock_cam]: frame 361  syms 2  target red-triangle -> bay E+8.6 (107 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:23,blue-triangle:6  bay2(E+8.6): red-triangle:107,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348004.527888032] [cloud_to_scan]: scan #1001: 266 bins hit, nearest 5.74 m
+[dock_cam-14] [INFO] [1797348005.639357128] [dock_cam]: frame 391  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348007.192479825] [gate_cam]: frame 401: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[vfh_avoider-12] [WARN] [1797348012.589066613] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[dock_cam-14] [INFO] [1797348013.704750532] [dock_cam]: frame 421  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348015.631443676] [cloud_to_scan]: scan #1101: 288 bins hit, nearest 3.56 m
+[gate_cam-13] [INFO] [1797348020.990781004] [gate_cam]: frame 451: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348021.662516816] [dock_cam]: frame 451  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348026.987225085] [cloud_to_scan]: scan #1201: 343 bins hit, nearest 3.14 m
+[dock_cam-14] [INFO] [1797348031.442836787] [dock_cam]: frame 481  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348036.205716019] [gate_cam]: frame 501: red 2 green 1  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348038.217838344] [cloud_to_scan]: scan #1301: 326 bins hit, nearest 6.13 m
+[dock_cam-14] [INFO] [1797348039.537506055] [dock_cam]: frame 511  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,blue-triangle:1  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[dock_cam-14] [INFO] [1797348045.831052829] [dock_cam]: frame 541  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348047.385683188] [gate_cam]: frame 551: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348049.412307041] [cloud_to_scan]: scan #1401: 214 bins hit, nearest 5.56 m
+[dock_cam-14] [INFO] [1797348056.130171903] [dock_cam]: frame 571  syms 2  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348060.555577103] [cloud_to_scan]: scan #1501: 295 bins hit, nearest 5.26 m
+[gate_cam-13] [INFO] [1797348063.021415929] [gate_cam]: frame 601: red 1 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348065.314788435] [dock_cam]: frame 601  syms 1  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348071.424966760] [cloud_to_scan]: scan #1601: 199 bins hit, nearest 7.32 m
+[dock_cam-14] [INFO] [1797348073.656462710] [dock_cam]: frame 631  syms 1  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348076.040072469] [gate_cam]: frame 651: red 0 green 1  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348082.176809523] [dock_cam]: frame 661  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348082.308537463] [cloud_to_scan]: scan #1701: 61 bins hit, nearest 4.57 m
+[dock_cam-14] [INFO] [1797348088.923787836] [dock_cam]: frame 691  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348090.103584591] [gate_cam]: frame 701: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348093.126540676] [cloud_to_scan]: scan #1801: 46 bins hit, nearest 5.55 m
+[dock_cam-14] [INFO] [1797348095.140346095] [dock_cam]: frame 721  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348102.608156960] [gate_cam]: frame 751: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348103.934605172] [cloud_to_scan]: scan #1901: 160 bins hit, nearest 5.43 m
+[dock_cam-14] [INFO] [1797348104.223783719] [dock_cam]: frame 751  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[dock_cam-14] [INFO] [1797348112.082342252] [dock_cam]: frame 781  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348114.890483075] [cloud_to_scan]: scan #2001: 87 bins hit, nearest 5.25 m
+[gate_cam-13] [INFO] [1797348116.605969897] [gate_cam]: frame 801: red 0 green 1  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348121.818373372] [dock_cam]: frame 811  syms 3  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348130.419454064] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[cloud_to_scan-10] [INFO] [1797348131.567767566] [cloud_to_scan]: scan #2101: 49 bins hit, nearest 7.11 m
+[dock_cam-14] [INFO] [1797348136.193663722] [dock_cam]: frame 841  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348138.522489501] [gate_cam]: frame 851: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348142.325468261] [cloud_to_scan]: scan #2201: 200 bins hit, nearest 9.04 m
+[dock_cam-14] [INFO] [1797348144.994628405] [dock_cam]: frame 871  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348153.169106265] [cloud_to_scan]: scan #2301: 137 bins hit, nearest 5.57 m
+[gate_cam-13] [INFO] [1797348153.493238076] [gate_cam]: frame 901: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348153.621273730] [dock_cam]: frame 901  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348165.009838463] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[cloud_to_scan-10] [INFO] [1797348166.372012394] [cloud_to_scan]: scan #2401: 123 bins hit, nearest 5.88 m
+[dock_cam-14] [INFO] [1797348166.463497312] [dock_cam]: frame 931  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348170.100708945] [gate_cam]: frame 951: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348175.517526909] [dock_cam]: frame 961  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348177.316481933] [cloud_to_scan]: scan #2501: 191 bins hit, nearest 5.17 m
+[dock_cam-14] [INFO] [1797348184.808104985] [dock_cam]: frame 991  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348185.707873730] [gate_cam]: frame 1001: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348188.458932498] [cloud_to_scan]: scan #2601: 244 bins hit, nearest 4.94 m
+[dock_cam-14] [INFO] [1797348191.528104726] [dock_cam]: frame 1021  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348197.271241056] [gate_cam]: frame 1051: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348199.461747473] [cloud_to_scan]: scan #2701: 58 bins hit, nearest 6.20 m
+[dock_cam-14] [INFO] [1797348199.899802089] [dock_cam]: frame 1051  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[dock_cam-14] [INFO] [1797348208.070026875] [dock_cam]: frame 1081  syms 1  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348209.903480490] [gate_cam]: frame 1101: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348210.364394028] [cloud_to_scan]: scan #2801: 75 bins hit, nearest 8.48 m
+[dock_cam-14] [INFO] [1797348215.203696603] [dock_cam]: frame 1111  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348221.369769431] [cloud_to_scan]: scan #2901: 176 bins hit, nearest 5.09 m
+[gate_cam-13] [INFO] [1797348221.671539562] [gate_cam]: frame 1151: red 1 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348221.672778491] [dock_cam]: frame 1141  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[dock_cam-14] [INFO] [1797348230.698704584] [dock_cam]: frame 1171  syms 2  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348232.258267880] [cloud_to_scan]: scan #3001: 161 bins hit, nearest 5.14 m
+[gate_cam-13] [INFO] [1797348235.205047335] [gate_cam]: frame 1201: red 1 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348239.553633505] [dock_cam]: frame 1201  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348243.052582527] [cloud_to_scan]: scan #3101: 215 bins hit, nearest 5.48 m
+[dock_cam-14] [INFO] [1797348249.723509893] [dock_cam]: frame 1231  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348252.188659829] [gate_cam]: frame 1251: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[cloud_to_scan-10] [INFO] [1797348253.846876224] [cloud_to_scan]: scan #3201: 207 bins hit, nearest 5.34 m
+[dock_cam-14] [INFO] [1797348258.622345098] [dock_cam]: frame 1261  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348267.696790527] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[cloud_to_scan-10] [INFO] [1797348270.557093801] [cloud_to_scan]: scan #3301: 211 bins hit, nearest 4.23 m
+[gate_cam-13] [INFO] [1797348270.963540220] [gate_cam]: frame 1301: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348271.613749727] [dock_cam]: frame 1291  syms 2  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348281.244151488] [cloud_to_scan]: scan #3401: 268 bins hit, nearest 5.00 m
+[dock_cam-14] [INFO] [1797348281.429912305] [dock_cam]: frame 1321  syms 3  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348284.118425445] [gate_cam]: frame 1351: red 2 green 4  pair yes  psi_gate 110.2 deg  d 26.3 m  pos E 1.9 N -12.6
+[dock_cam-14] [INFO] [1797348288.868033132] [dock_cam]: frame 1351  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348292.078297714] [cloud_to_scan]: scan #3501: 204 bins hit, nearest 5.14 m
+[gate_cam-13] [INFO] [1797348297.570959061] [gate_cam]: frame 1401: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348297.815251753] [dock_cam]: frame 1381  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348302.229685899] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[cloud_to_scan-10] [INFO] [1797348305.275695663] [cloud_to_scan]: scan #3601: 228 bins hit, nearest 2.86 m
+[dock_cam-14] [INFO] [1797348306.106281260] [dock_cam]: frame 1411  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348310.341631433] [gate_cam]: frame 1451: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348312.625779997] [dock_cam]: frame 1441  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348316.383405710] [cloud_to_scan]: scan #3701: 306 bins hit, nearest 4.03 m
+[dock_cam-14] [INFO] [1797348318.159272551] [dock_cam]: frame 1471  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348320.661054640] [gate_cam]: frame 1501: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348325.186774895] [dock_cam]: frame 1501  syms 6  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348327.562549097] [cloud_to_scan]: scan #3801: 260 bins hit, nearest 3.34 m
+[gate_cam-13] [INFO] [1797348330.965564657] [gate_cam]: frame 1551: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348331.525640822] [dock_cam]: frame 1531  syms 1  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[dock_cam-14] [INFO] [1797348337.311285210] [dock_cam]: frame 1561  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348338.561271997] [cloud_to_scan]: scan #3901: 241 bins hit, nearest 4.41 m
+[gate_cam-13] [INFO] [1797348341.216145115] [gate_cam]: frame 1601: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348344.924359950] [dock_cam]: frame 1591  syms 2  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348349.544380774] [cloud_to_scan]: scan #4001: 310 bins hit, nearest 3.68 m
+[dock_cam-14] [INFO] [1797348350.954981686] [dock_cam]: frame 1621  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348352.168964380] [gate_cam]: frame 1651: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348359.236111658] [dock_cam]: frame 1651  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348360.476810190] [cloud_to_scan]: scan #4101: 256 bins hit, nearest 4.64 m
+[gate_cam-13] [INFO] [1797348366.374030336] [gate_cam]: frame 1701: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[vfh_avoider-12] [WARN] [1797348369.974031472] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[dock_cam-14] [INFO] [1797348370.279271624] [dock_cam]: frame 1681  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348374.430886695] [cloud_to_scan]: scan #4201: 108 bins hit, nearest 4.58 m
+[dock_cam-14] [INFO] [1797348377.678173503] [dock_cam]: frame 1711  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348380.422842301] [gate_cam]: frame 1751: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348385.216981449] [dock_cam]: frame 1741  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348385.358854230] [cloud_to_scan]: scan #4301: 289 bins hit, nearest 3.93 m
+[gate_cam-13] [INFO] [1797348392.714370715] [gate_cam]: frame 1801: red 0 green 0  pair no  psi_gate 0.0 deg  d 0.0 m  pos E 0.0 N 0.0
+[dock_cam-14] [INFO] [1797348393.580084581] [dock_cam]: frame 1771  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348396.268186035] [cloud_to_scan]: scan #4401: 395 bins hit, nearest 4.07 m
+[dock_cam-14] [INFO] [1797348399.829153118] [dock_cam]: frame 1801  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348405.385595291] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[gate_cam-13] [INFO] [1797348406.748739522] [gate_cam]: frame 1851: red 1 green 1  pair yes  psi_gate -86.2 deg  d 28.9 m  pos E -69.2 N -39.2
+[cloud_to_scan-10] [INFO] [1797348410.714126576] [cloud_to_scan]: scan #4501: 209 bins hit, nearest 5.22 m
+[dock_cam-14] [INFO] [1797348411.067826831] [dock_cam]: frame 1831  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[dock_cam-14] [INFO] [1797348417.761696061] [dock_cam]: frame 1861  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348418.004449600] [gate_cam]: frame 1901: red 1 green 1  pair yes  psi_gate -83.8 deg  d 28.3 m  pos E -69.6 N -39.1
+[cloud_to_scan-10] [INFO] [1797348422.159253321] [cloud_to_scan]: scan #4601: 122 bins hit, nearest 5.62 m
+[dock_cam-14] [INFO] [1797348423.425457605] [dock_cam]: frame 1891  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348426.926248984] [gate_cam]: frame 1951: red 1 green 1  pair yes  psi_gate -83.8 deg  d 27.0 m  pos E -68.5 N -39.3
+[dock_cam-14] [INFO] [1797348428.536295856] [dock_cam]: frame 1921  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348433.647014997] [cloud_to_scan]: scan #4701: 152 bins hit, nearest 5.90 m
+[dock_cam-14] [INFO] [1797348435.386221432] [dock_cam]: frame 1951  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348440.606657240] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[gate_cam-13] [INFO] [1797348441.828126470] [gate_cam]: frame 2001: red 1 green 1  pair yes  psi_gate -83.6 deg  d 27.7 m  pos E -69.1 N -39.1
+[dock_cam-14] [INFO] [1797348445.417807476] [dock_cam]: frame 1981  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348447.643066261] [cloud_to_scan]: scan #4801: 210 bins hit, nearest 4.88 m
+[dock_cam-14] [INFO] [1797348450.562700160] [dock_cam]: frame 2011  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[gate_cam-13] [INFO] [1797348451.590711002] [gate_cam]: frame 2051: red 1 green 1  pair yes  psi_gate -83.5 deg  d 27.7 m  pos E -69.0 N -39.1
+[dock_cam-14] [INFO] [1797348456.738566880] [dock_cam]: frame 2041  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348458.895083269] [cloud_to_scan]: scan #4901: 212 bins hit, nearest 4.57 m
+[gate_cam-13] [INFO] [1797348464.179687137] [gate_cam]: frame 2101: red 1 green 1  pair yes  psi_gate -83.5 deg  d 27.7 m  pos E -69.0 N -39.1
+[dock_cam-14] [INFO] [1797348465.523878898] [dock_cam]: frame 2071  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[cloud_to_scan-10] [INFO] [1797348470.270078987] [cloud_to_scan]: scan #5001: 206 bins hit, nearest 4.83 m
+[dock_cam-14] [INFO] [1797348472.319040535] [dock_cam]: frame 2101  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8
+[vfh_avoider-12] [WARN] [1797348475.796486650] [collision_avoidance_enu]: Sensor input stale — Stopping.
+[gate_cam-13] [INFO] [1797348478.618731231] [gate_cam]: frame 2151: red 1 green 1  pair yes  psi_gate -84.1 deg  d 28.9 m  pos E -70.4 N -39.3
+[dock_cam-14] [INFO] [1797348481.978481166] [dock_cam]: frame 2131  syms 0  target red-triangle -> bay E+8.6 (130 votes)   | bay0(E-8.6): blue-square:5,orange-circle:4  bay1(E+0.0): green-circle:27,blue-triangle:6  bay2(E+8.6): red-triangle:130,blue-triangle:8

@@ -1,0 +1,18 @@
+# MATLAB / Simulink 가 만드는 것
+slprj/
+*.slxc
+*.autosave
+*.asv
++bus_conv_fcns/
+*_ert_rtw/
+*_grt_rtw/
+
+# ROS 2 빌드 · 파이썬 캐시
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+__pycache__/
+*.pyc
+
+# 배 URDF — xacro 가 절대경로를 박아 PC 마다 다름. run_all.sh 가 처음 한 번 만든다
+ros2_ws/src/haeyang_mission/generated/

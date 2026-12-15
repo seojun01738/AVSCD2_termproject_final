@@ -1,0 +1,11 @@
+# WSL 에서 도는 파일은 줄 끝을 LF 로 고정 (CRLF 면 bash 가 $'\r' 오류를 냄)
+*.sh      text eol=lf
+*.py      text eol=lf
+*.xacro   text eol=lf
+*.sdf     text eol=lf
+*.config  text eol=lf
+ros2_ws/src/haeyang_mission/course/W09_vrx_lite/bin/* binary
+
+*.slx  binary
+*.mp4  binary
+*.png  binary
